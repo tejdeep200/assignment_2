@@ -1,0 +1,21 @@
+task1:
+1.in this task we take input of integer from the user
+2.according to the input the discount percentage will be taken
+3.we use try except and give valueerror when user input the wrong value and in if block if the input amount is less than zero we will exit the loop
+extra we will calculate tax,sub total and final amount
+
+task 2:
+1.from the ordered list we iterate for loop for each in in ordered list we check the discount and calculate the discount and the final amount and print the order amount of the list for each item then the discount and final amount
+2.total revenue we intinate with 0 outside the for loop and we add for eevry item the revenue in the total revenue and then calculated the didcounted items as 800 is less than 1000 its is the only list item which will not get discount
+
+task3:
+we take empty order list  and we take while loop as always true condtion so that it itrates 
+unitil we press q first we show all the options to the users if he press q we exit the loop 
+and if he presses the 1 we will ask the amopunt and add the amount in the order list
+and if he presses 2 we show all the orders with applying discount using the if loop and there is continue after pressing 1 and 2 so that loop will continue 
+ 
+
+ task 5:
+i took for loop and iterate through saled in daily list if sales is -1 we should break the loop i intentionally took while loop to break so that 300 in the list will count or else we will looses 
+300 value here we are breaking a loop and we printing corrrupted data and we are iterating till the end of for loop if we dont take while then the program will end in -1 and 300 will not be taken in total sales
+i met all the conditions u didnt mention wheter to break a loop or a for loop 
